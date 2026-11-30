@@ -1,9 +1,9 @@
 /* Mythwake hiscores - written by the game server (Server/src/Hiscores.cs). Do not edit by hand. */
 window.MYTHWAKE_HISCORES = {
-  updated: "2026-11-30 04:09 UTC",
+  updated: "2026-11-30 04:19 UTC",
   online: 2,
   players: [
-    { name: "Vedder96", skills: [[20, 52598], [20, 48581], [27, 187982], [20, 49169], [24, 115272], [19, 44697], [18, 36880], [24, 104729], [16, 23084], [16, 23853], [18, 33994], [18, 32734], [16, 22982], [17, 30065]] },
+    { name: "Vedder96", skills: [[20, 52598], [20, 48581], [27, 187982], [20, 49169], [24, 115272], [19, 44697], [18, 36880], [24, 106097], [16, 23084], [16, 23853], [18, 33994], [18, 32734], [16, 23540], [17, 30065]] },
     { name: "Bay", skills: [[13, 11036], [25, 124753], [22, 77900], [17, 25231], [22, 82779], [22, 77456], [17, 26140], [19, 45884], [25, 120872], [19, 47761], [11, 6666], [19, 39878], [22, 80106], [13, 10269]] },
     { name: "Erc", skills: [[11, 5647], [23, 97187], [9, 2657], [14, 14158], [19, 41831], [20, 51455], [16, 21641], [13, 12117], [18, 36676], [17, 29044], [16, 21797], [15, 17895], [5, 636], [12, 7032]] },
     { name: "Mckdank", skills: [[23, 94556], [10, 4022], [20, 49848], [22, 74509], [22, 77622], [15, 15751], [8, 1642], [16, 22842], [12, 7487], [13, 12046], [5, 658], [6, 837], [9, 2821], [14, 13829]] },
@@ -54,7 +54,7 @@ window.MYTHWAKE_HISCORES = {
     duel_wins: [],
     rush_best_streak: [{ name: "Bay", score: 12 }],
     rush_orders: [{ name: "Bay", score: 12 }],
-    fogwrack_returns: [{ name: "Vedder96", score: 886 }, { name: "Bay", score: 376 }],
+    fogwrack_returns: [{ name: "Vedder96", score: 902 }, { name: "Bay", score: 376 }],
     fogborn_defeated: [{ name: "Bay", score: 9 }],
     lanterns_lit: [{ name: "Vedder96", score: 3 }, { name: "Bay", score: 3 }, { name: "Erc", score: 3 }, { name: "JaiDGreat", score: 2 }],
     wreck_searches: [{ name: "Erc", score: 17 }, { name: "Bay", score: 7 }],
