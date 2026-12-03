@@ -1,6 +1,6 @@
 /* Mythwake hiscores - written by the game server (Server/src/Hiscores.cs). Do not edit by hand. */
 window.MYTHWAKE_HISCORES = {
-  updated: "2026-12-03 17:47 UTC",
+  updated: "2026-12-03 17:57 UTC",
   online: 1,
   players: [
     { name: "Vedder96", skills: [[20, 52625], [20, 54717], [28, 194832], [20, 49439], [24, 117321], [19, 44697], [20, 50448], [24, 108858], [16, 23464], [16, 23853], [18, 33994], [18, 37040], [17, 25648], [17, 30629]] },
@@ -8,8 +8,8 @@ window.MYTHWAKE_HISCORES = {
     { name: "Erc", skills: [[11, 5647], [23, 97187], [9, 2657], [14, 14158], [19, 41831], [20, 51455], [16, 21641], [13, 12117], [18, 36676], [17, 29044], [16, 21797], [15, 17895], [5, 636], [12, 7032]] },
     { name: "Mckdank", skills: [[23, 94556], [10, 4022], [20, 49848], [22, 74509], [22, 77622], [15, 15751], [8, 1642], [16, 22842], [12, 7487], [13, 12046], [5, 658], [6, 837], [9, 2821], [14, 13829]] },
     { name: "MKTAY", skills: [[10, 3566], [1, 12], [1, 47], [7, 1330], [10, 5033], [9, 2410], [13, 10816], [12, 7980], [12, 8352], [6, 1027], [1, 0], [1, 0], [3, 240], [10, 3916]] },
+    { name: "JaiDGreat", skills: [[5, 534], [1, 0], [14, 14192], [9, 2880], [12, 9143], [5, 440], [7, 1127], [11, 5344], [4, 352], [4, 380], [9, 2483], [5, 496], [3, 199], [5, 580]] },
     { name: "Wizen", skills: [[1, 29], [1, 3], [16, 23145], [3, 192], [13, 11155], [6, 1031], [7, 1445], [5, 588], [7, 1565], [6, 855], [6, 764], [9, 2480], [5, 611], [5, 585]] },
-    { name: "JaiDGreat", skills: [[5, 534], [1, 0], [14, 14192], [9, 2880], [12, 9143], [5, 440], [7, 1127], [5, 444], [4, 352], [4, 380], [6, 908], [5, 496], [3, 186], [5, 580]] },
     { name: "NicePriapism", skills: [[4, 296], [1, 12], [20, 49019], [11, 6134], [16, 21572], [5, 420], [7, 1099], [4, 360], [2, 64], [4, 417], [1, 0], [1, 0], [1, 0], [3, 216]] },
     { name: "Camora", skills: [[2, 63], [11, 5459], [3, 139], [2, 61], [11, 5317], [8, 2140], [7, 1435], [7, 1260], [1, 0], [6, 773], [6, 800], [1, 2], [1, 0], [5, 582]] },
     { name: "Seraaphik", skills: [[2, 107], [1, 40], [11, 5780], [1, 36], [11, 5436], [6, 960], [4, 368], [6, 874], [5, 499], [6, 758], [1, 0], [1, 4], [5, 492], [5, 656]] },
@@ -61,5 +61,5 @@ window.MYTHWAKE_HISCORES = {
     wreck_searches: [{ name: "Erc", score: 17 }, { name: "Bay", score: 7 }],
     caravans_escorted: []
   },
-  quests: [{ name: "Vedder96", score: 32 }, { name: "Bay", score: 26 }, { name: "Erc", score: 20 }, { name: "Mckdank", score: 14 }, { name: "Wizen", score: 12 }, { name: "JaiDGreat", score: 8 }, { name: "Seraaphik", score: 6 }, { name: "duu", score: 4 }, { name: "XenosVires", score: 3 }, { name: "Valeria", score: 3 }, { name: "SpllCst", score: 3 }, { name: "Chosen", score: 2 }, { name: "MKTAY", score: 1 }, { name: "oligi", score: 1 }, { name: "strelly", score: 1 }]
+  quests: [{ name: "Vedder96", score: 32 }, { name: "Bay", score: 26 }, { name: "Erc", score: 20 }, { name: "Mckdank", score: 14 }, { name: "Wizen", score: 12 }, { name: "JaiDGreat", score: 10 }, { name: "Seraaphik", score: 6 }, { name: "duu", score: 4 }, { name: "XenosVires", score: 3 }, { name: "Valeria", score: 3 }, { name: "SpllCst", score: 3 }, { name: "Chosen", score: 2 }, { name: "MKTAY", score: 1 }, { name: "oligi", score: 1 }, { name: "strelly", score: 1 }]
 };
