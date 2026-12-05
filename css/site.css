@@ -419,3 +419,104 @@ input:focus-visible, button:focus-visible, a:focus-visible { outline: 3px solid 
 .hs-guild { display: flex; align-items: center; gap: 8px; }
 .hs-emblem { width: 28px; height: 28px; flex: none; }
 .hs-emblem.none { visibility: hidden; }
+
+/* Winterfast uses the same wreath and Giftwright players see in Tolvadden. */
+.winterfast-season {
+  --teal: #204c39;
+  --teal2: #336546;
+}
+.winterfast-season body {
+  background-color: #0b241f;
+  background-image:
+    radial-gradient(circle at 11px 17px, #c4dbd655 1px, transparent 1.5px),
+    radial-gradient(circle at 41px 50px, #e8efd94d 1.3px, transparent 1.8px),
+    radial-gradient(ellipse at 50% 0, #345947, transparent 65%);
+  background-size: 79px 87px, 117px 131px, 100% 100%;
+}
+.winterfast-season .banner::before {
+  content: "";
+  position: absolute;
+  z-index: 1;
+  inset: 0;
+  pointer-events: none;
+  background: url("../img/updates/winterfast/wreath.webp") left 3% center / auto min(65%, 106px) no-repeat,
+              url("../img/updates/winterfast/wreath.webp") right 3% center / auto min(65%, 106px) no-repeat;
+}
+.winterfast-season .banner::after {
+  background-image:
+    radial-gradient(circle at 12px 9px, #fff9 1px, transparent 1.7px),
+    radial-gradient(circle at 46px 19px, #fff7 1.3px, transparent 2px),
+    linear-gradient(0deg, #09292099, transparent 65%);
+  background-size: 97px 71px, 147px 99px, 100% 100%;
+}
+.winterfast-season .topnav a[aria-current="page"] {
+  color: #fff3da;
+  background: #842f38;
+  box-shadow: inset 0 -3px #e5bc70;
+  text-shadow: 0 2px #4b1c24;
+}
+.winterfast-feature {
+  display: grid;
+  grid-template-columns: 1.2fr .95fr;
+  isolation: isolate;
+  background: #153c2d;
+  color: #fff5df;
+}
+.winterfast-feature[hidden] { display: none; }
+.winterfast-copy { padding: clamp(18px, 3vw, 28px); }
+.winterfast-copy h2 {
+  margin: .15em 0;
+  color: #fff2cb;
+  font-size: clamp(2.15rem, 4.7vw, 3.2rem);
+  text-shadow: 0 3px #0d281f;
+}
+.winterfast-copy p { margin: 0; }
+.winterfast-copy .winterfast-dates {
+  color: #f4ce86;
+  font-size: .88rem;
+  font-weight: 750;
+  letter-spacing: .08em;
+  text-transform: uppercase;
+}
+.winterfast-copy .btn {
+  margin: 14px 0 4px;
+  padding: 9px 16px 7px;
+  font-size: 1.08rem;
+  border-color: #36151b;
+  background: #922f3d;
+  color: #fff4de;
+  box-shadow: 0 3px #30181c, inset 0 0 0 1px #d99d68;
+}
+.winterfast-copy .btn:hover { background: #ad3c49; }
+.winterfast-copy .btn:focus-visible { outline: 3px solid #ffe3a1; outline-offset: 3px; }
+.winterfast-scene {
+  position: relative;
+  background: linear-gradient(90deg, #153c2d, transparent 33%),
+    url("../img/updates/winterfast/hero-960.jpg") 70% 40% / cover;
+}
+.winterfast-scene img {
+  position: absolute;
+  right: 10%;
+  bottom: 6%;
+  width: auto;
+  height: 77%;
+  max-width: 78%;
+  object-fit: contain;
+  object-position: bottom;
+  filter: drop-shadow(0 3px 2px #102c2480);
+}
+@media (max-width: 640px) {
+  .winterfast-season .banner::before { background-size: clamp(26px, 9vw, 48px) auto; }
+  .winterfast-season .banner .logo { max-width: 71%; }
+}
+@media (max-width: 480px) {
+  .winterfast-feature { grid-template-columns: 1fr; }
+  .winterfast-scene {
+    grid-row: 1;
+    height: 128px;
+    background-image: linear-gradient(0deg, #153c2d, transparent 28%), url("../img/updates/winterfast/hero-960.jpg");
+    background-position: center, 50% 45%;
+  }
+  .winterfast-scene img { height: 94%; right: 12%; bottom: 1%; }
+  .winterfast-copy { padding: 4px 18px 18px; }
+}

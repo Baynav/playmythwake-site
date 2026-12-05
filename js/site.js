@@ -17,6 +17,11 @@
     return el("span", "todo", "[Placeholder: " + text + "]");
   }
 
+  var now = Date.now();
+  var winterfast = now >= Date.UTC(2026, 11, 5) && now < Date.UTC(2027, 0, 4, 5);
+  document.documentElement.classList.toggle("winterfast-season", winterfast);
+  each("[data-winterfast-feature]", function (feature) { feature.hidden = !winterfast; });
+
   /* ---- Players online, under the logo (every page) ----
      The game server writes data/hiscores.js every few minutes with "online: N", and it is published here about every
      ten minutes. Read as text (the file is never run on pages that don't need it); nothing shows if the count is
@@ -171,6 +176,10 @@
     return "post-" + (post.date || "") + "-" +
       String(post.title || "").toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "");
   }
+  // Shared news links keep their original IDs even when a story has its own illustrated page.
+  var articlePages = {
+    "post-2026-12-05-winterfast-the-giftwright-the-santa-hat-and-crackers-to-pull": "/winterfast"
+  };
   /* The short version of a post for lists: the intro and the Highlights (the rest is on the post's own page). */
   function summaryOf(body) {
     var text = String(body || "").replace(/[ \t]*<!--[\s\S]*?-->[ \t]*(\r?\n|$)/g, "").trim();
@@ -185,6 +194,7 @@
      "brief" (Home: first paragraph + Read more). */
   function postCard(post, mode) {
     var id = postId(post);
+    var href = articlePages[id] || "news#" + id;
     var art = el("article", "post");
     art.id = id;
     var meta = el("p", "post-meta");
@@ -198,7 +208,7 @@
       h.textContent = post.title || "";
     } else {
       var link = el("a", null, post.title || "");
-      link.href = "news#" + id;
+      link.href = href;
       h.appendChild(link);
     }
     art.appendChild(h);
@@ -211,9 +221,9 @@
       body.textContent = "";
       body.appendChild(first);
     }
-    if (mode !== "full" && (sum.more || mode === "brief")) {
+    if (mode !== "full" && (articlePages[id] || sum.more || mode === "brief")) {
       var more = el("a", "more", "Read more");
-      more.href = "news#" + id;
+      more.href = href;
       more.setAttribute("aria-label", "Read more: " + (post.title || ""));
       body.appendChild(more);
     }
@@ -241,6 +251,11 @@
       var one = null;
       if (want) posts.forEach(function (p) { if (!one && postId(p) === want) one = p; });
       if (one) {
+        var article = articlePages[postId(one)];
+        if (article) {
+          location.replace(article);
+          return;
+        }
         var back = el("p", "post-back");
         var a = el("a", null, "\u2190 Back to all news");
         a.href = "news";
