@@ -6,12 +6,20 @@
     <description>News and patch notes for Mythwake, an online 2D RPG.</description>
     <language>en</language>
     <atom:link href="https://playmythwake.com/news.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Fri, 27 Nov 2026 17:41:28 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 20:11:30 +0000</lastBuildDate>
     <image>
       <url>https://playmythwake.com/img/apple-touch-icon.png</url>
       <title>Mythwake News</title>
       <link>https://playmythwake.com/news</link>
     </image>
+    <item>
+      <title>Winterfast - the Giftwright, the Santa Hat and Crackers to Pull</title>
+      <link>https://playmythwake.com/news#post-2026-12-05-winterfast-the-giftwright-the-santa-hat-and-crackers-to-pull</link>
+      <guid isPermaLink="true">https://playmythwake.com/news#post-2026-12-05-winterfast-the-giftwright-the-santa-hat-and-crackers-to-pull</guid>
+      <pubDate>Sat, 05 Dec 2026 20:11:30 +0000</pubDate>
+      <category>Patch notes</category>
+      <description>&lt;p&gt;Winterfast, Mythwake&amp;#39;s winter festival, starts today. It runs from Dec 5, 17:00 UTC to Jan 4, 17:00 UTC. The game closes for a few minutes while the update goes in.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Snow and cracker pulling need the newest version of the game.&lt;/strong&gt; It is on its way to the Microsoft Store and Google Play: update as soon as your store offers it. Until then you can play the quest and the daily gift rounds, and the crackers you earn keep until you can pull them.&lt;/p&gt;&lt;p&gt;Found something odd? Use Menu &amp;gt; Report a bug or tell us on the Discord. Available on Windows (Microsoft Store) and Android (Google Play).&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Highlights&lt;/strong&gt;&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;strong&gt;Winterfast is here.&lt;/strong&gt; The Giftwright has come down from the north to Tolvadden square with a sleigh, two frost-stags and no gifts: Frost Imps stole them.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;A quest for the Santa Hat.&lt;/strong&gt; In &amp;quot;The Empty Sleigh&amp;quot; you win the gifts back, deliver them and bake for the frost-stags. Any level can do it.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;A gift round every day.&lt;/strong&gt; After the quest the Giftwright hands you one sack of 5 gifts a day for people in the towns. Deliver 7 sacks during the festival and the Candy Cane is yours.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Crackers and Paper Crowns.&lt;/strong&gt; Every daily sack holds a Winterfast Cracker. Pull it with another player: each of you gets a small gift and a rare chance at a Paper Crown in one of six colours.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;The towns are dressed.&lt;/strong&gt; Wreaths over the doors, lanterns, a tree in the square and snow.&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://playmythwake.com/news#post-2026-12-05-winterfast-the-giftwright-the-santa-hat-and-crackers-to-pull"&gt;Read the full notes&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
     <item>
       <title>The Undermarket Rework, Wreck Salvage and Quests on the Map</title>
       <link>https://playmythwake.com/news#post-2026-11-27-the-undermarket-rework-wreck-salvage-and-quests-on-the-map</link>

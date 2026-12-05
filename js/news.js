@@ -13,6 +13,37 @@
 
 window.MYTHWAKE_NEWS = [
   {
+    date: "2026-12-05",
+    category: "Patch notes",
+    title: "Winterfast - the Giftwright, the Santa Hat and Crackers to Pull",
+    published: "2026-12-05T20:11:30Z",
+    body: `
+Winterfast, Mythwake's winter festival, starts today. It runs from Dec 5, 17:00 UTC to Jan 4, 17:00 UTC. The game closes for a few minutes while the update goes in.
+
+**Snow and cracker pulling need the newest version of the game.** It is on its way to the Microsoft Store and Google Play: update as soon as your store offers it. Until then you can play the quest and the daily gift rounds, and the crackers you earn keep until you can pull them.
+
+Found something odd? Use Menu > Report a bug or tell us on the Discord. Available on Windows (Microsoft Store) and Android (Google Play).
+
+## Highlights
+- **Winterfast is here.** The Giftwright has come down from the north to Tolvadden square with a sleigh, two frost-stags and no gifts: Frost Imps stole them.
+- **A quest for the Santa Hat.** In "The Empty Sleigh" you win the gifts back, deliver them and bake for the frost-stags. Any level can do it.
+- **A gift round every day.** After the quest the Giftwright hands you one sack of 5 gifts a day for people in the towns. Deliver 7 sacks during the festival and the Candy Cane is yours.
+- **Crackers and Paper Crowns.** Every daily sack holds a Winterfast Cracker. Pull it with another player: each of you gets a small gift and a rare chance at a Paper Crown in one of six colours.
+- **The towns are dressed.** Wreaths over the doors, lanterns, a tree in the square and snow.
+
+## New
+- **The Giftwright** stands by his sleigh in Tolvadden square until the festival ends.
+- **Quest: The Empty Sleigh.** Any level, on your own. A Frost Imp Hoarder (Lv 4) hides outside each of Pellow, Wheatlow and Lanvean with a Stolen Sack. Take each sack back to its owner in town, bake 2 Winterfast Gingerbread and feed the frost-stags. Reward: the Santa Hat and 100 Cooking XP. The quest can be started while the festival runs.
+- **Santa Hat:** headgear with no stats. It can't be traded.
+- **Gift rounds:** one sack of 5 addressed gifts a day, delivered in any order. A new sack is ready each day at 00:00 UTC.
+- **Candy Cane:** carried in the hand, no stats, for delivering 7 sacks on any 7 days. It can't be traded.
+- **Winterfast Crackers:** one in every daily sack. Choose "Pull a cracker" on a player near you, or "Pull with..." on the cracker itself; they accept and you pull it together. Each of you gets a small gift (gingerbread, a few coins, an ore, a log, or just the joke) and a rare chance at a Paper Crown. You can take part in 3 pulls a day. Crackers can't be traded, and any left when the festival ends go damp.
+- **Paper Crowns** in six colours: headgear with no stats. They can be traded, and none are made after the festival.
+- **Winterfast Gingerbread:** Cooking 1, on a range or a campfire, from Gingerbread Dough the Giftwright sells for 2 coins. It never burns, and it heals as much as Shrimp.
+- **Falling snow** in the festival towns, with a "Falling snow" switch in Settings.
+`
+  },
+  {
     date: "2026-11-27",
     category: "Patch notes",
     title: "The Undermarket Rework, Wreck Salvage and Quests on the Map",
