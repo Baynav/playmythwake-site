@@ -18,18 +18,20 @@ window.MYTHWAKE_NEWS = [
     title: "Winterfast - the Giftwright, the Santa Hat and Crackers to Pull",
     published: "2026-12-05T20:11:30Z",
     body: `
-Winterfast, Mythwake's winter festival, starts today. It runs from Dec 5, 17:00 UTC to Jan 4, 17:00 UTC. The game closes for a few minutes while the update goes in.
+Winterfast, Mythwake's winter festival, starts today and runs until Jan 4, 05:00 UTC. The game closes for a few minutes while the update goes in.
 
-**Snow and cracker pulling need the newest version of the game.** It is on its way to the Microsoft Store and Google Play: update as soon as your store offers it. Until then you can play the quest and the daily gift rounds, and the crackers you earn keep until you can pull them.
+**Snow and cracker pulling need the newest version of the game.** It is out now on Google Play and the Microsoft Store: update if your store hasn't yet. Until then you can play the quest and the daily gift rounds, and the crackers you earn keep until you can pull them.
 
 Found something odd? Use Menu > Report a bug or tell us on the Discord. Available on Windows (Microsoft Store) and Android (Google Play).
+
+**Full notes with pictures:** https://playmythwake.com/winterfast
 
 ## Highlights
 - **Winterfast is here.** The Giftwright has come down from the north to Tolvadden square with a sleigh, two frost-stags and no gifts: Frost Imps stole them.
 - **A quest for the Santa Hat.** In "The Empty Sleigh" you win the gifts back, deliver them and bake for the frost-stags. Any level can do it.
 - **A gift round every day.** After the quest the Giftwright hands you one sack of 5 gifts a day for people in the towns. Deliver 7 sacks during the festival and the Candy Cane is yours.
 - **Crackers and Paper Crowns.** Every daily sack holds a Winterfast Cracker. Pull it with another player: each of you gets a small gift and a rare chance at a Paper Crown in one of six colours.
-- **The towns are dressed.** Wreaths over the doors, lanterns, a tree in the square and snow.
+- **The towns are dressed.** Wreaths on the houses, lanterns, a tree in the square and snow.
 
 ## New
 - **The Giftwright** stands by his sleigh in Tolvadden square until the festival ends.
@@ -41,6 +43,23 @@ Found something odd? Use Menu > Report a bug or tell us on the Discord. Availabl
 - **Paper Crowns** in six colours: headgear with no stats. They can be traded, and none are made after the festival.
 - **Winterfast Gingerbread:** Cooking 1, on a range or a campfire, from Gingerbread Dough the Giftwright sells for 2 coins. It never burns, and it heals as much as Shrimp.
 - **Falling snow** in the festival towns, with a "Falling snow" switch in Settings.
+
+## Improvements
+- Bag and bank **Sort** now goes by skill: coins, gear, tools, then each gathering skill followed by the craft that uses it (Prospecting, Smithing, Logging, Woodworking, Angling, Cooking, Foraging, Alchemy, Tailoring). Inside each, what you gather comes first, then materials, then what you make, each in level order.
+- The world map draws every gathering spot in the colour of what it gives: silver rocks are silver (were drawn copper) and coal rocks near-black (were pale grey). Coal dots get a light ring so they stand out.
+- Iron is a dark rust-grey on the map and on Iron Ore (was pale grey).
+
+## Balance
+- Bosses come back sooner: 4 minutes plus 3 seconds a level, so 4.4 to 6 minutes for the bosses you can reach (were 7 to 16). Old Gnasher 4.4 minutes (was 7), the Bog King 5.6 (was 13), the Storm Titan 6 (was 16.3).
+- Boss rare drops and mastery books are a little less likely on each kill to match, so camping a boss finds about 25% more of them an hour than before. Boss XP a kill is unchanged.
+- Tailoring: weaving leather and cloth pays what smelting a bar does. Soft Leather and Linen Cloth 4 XP (was 2), Rugged Leather and Wool Cloth 15 (was 7), Thick Leather and Silk Cloth 17 (was 8).
+- Wool Cord 8 XP (was 14): it takes one Fleece and Wool Cloth takes two, so both pay the same for each Fleece.
+- Silver Necklace 55 XP (was 44), so it pays more than the Silver Pendant that goes into it.
+- The Undermarket's Rag Wraps follow Tailoring up: Rough 28 XP (was 22), Plain 62 (was 55), Sound 70 (was 62), Sturdy 105 (was 93).
+
+## Fixes
+- The Quietfin and Mistcarp spots at Quietside's jetty are there from the moment the server starts (some were missing until they moved).
+- Raw Quietfin's item card says it is a raw fish to cook first (Cooking 16), and how much less it heals eaten raw, instead of the cooked fish's "Eat to heal".
 `
   },
   {
