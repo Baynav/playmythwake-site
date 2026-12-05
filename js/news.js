@@ -30,18 +30,20 @@ Found something odd? Use Menu > Report a bug or tell us on the Discord. Availabl
 - **Winterfast is here.** The Giftwright has come down from the north to Tolvadden square with a sleigh, two frost-stags and no gifts: Frost Imps stole them.
 - **A quest for the Santa Hat.** In "The Empty Sleigh" you win the gifts back, deliver them and bake for the frost-stags. Any level can do it.
 - **A gift round every day.** After the quest the Giftwright hands you one sack of 5 gifts a day for people in the towns. Deliver 7 sacks during the festival and the Candy Cane is yours.
-- **Crackers and Paper Crowns.** Every daily sack holds a Winterfast Cracker. Pull it with another player: each of you gets a small gift and a rare chance at a Paper Crown in one of six colours.
-- **The towns are dressed.** Wreaths on the houses, lanterns, a tree in the square and snow.
+- **Crackers and rare hats.** Every daily sack holds a Winterfast Cracker. Pull it with another player: each of you gets a small gift and a rare chance at a Paper Crown in one of six colours, a Santa Hat or a Candy Cane.
+- **Gifts to trade.** The Santa Hat, the Candy Cane, crackers and Paper Crowns can all be traded.
+- **The towns are dressed.** Wreaths under the windows, lanterns, a tree in the square and snow.
 
 ## New
 - **The Giftwright** stands by his sleigh in Tolvadden square until the festival ends.
-- **Quest: The Empty Sleigh.** Any level, on your own. A Frost Imp Hoarder (Lv 4) hides outside each of Pellow, Wheatlow and Lanvean with a Stolen Sack. Take each sack back to its owner in town, bake 2 Winterfast Gingerbread and feed the frost-stags. Reward: the Santa Hat and 100 Cooking XP. The quest can be started while the festival runs.
-- **Santa Hat:** headgear with no stats. It can't be traded.
+- **Quest: The Empty Sleigh.** Any level, on your own. Three Frost Imp Hoarders (Lv 4) hide outside each of Pellow, Wheatlow and Lanvean; one kill there gives you that town's Stolen Sack. Take each sack back to its owner in town, bake 2 Winterfast Gingerbread and feed the frost-stags. Reward: the Santa Hat and 100 Cooking XP. The quest can be started while the festival runs.
+- **Santa Hat:** headgear with no stats. It can be traded.
 - **Gift rounds:** one sack of 5 addressed gifts a day, delivered in any order. A new sack is ready each day at 00:00 UTC.
-- **Candy Cane:** carried in the hand, no stats, for delivering 7 sacks on any 7 days. It can't be traded.
-- **Winterfast Crackers:** one in every daily sack. Choose "Pull a cracker" on a player near you, or "Pull with..." on the cracker itself; they accept and you pull it together. Each of you gets a small gift (gingerbread, a few coins, an ore, a log, or just the joke) and a rare chance at a Paper Crown. You can take part in 3 pulls a day. Crackers can't be traded, and any left when the festival ends go damp.
-- **Paper Crowns** in six colours: headgear with no stats. They can be traded, and none are made after the festival.
-- **Winterfast Gingerbread:** Cooking 1, on a range or a campfire, from Gingerbread Dough the Giftwright sells for 2 coins. It never burns, and it heals as much as Shrimp.
+- **Candy Cane:** carried in the hand, no stats, for delivering 7 sacks on any 7 days. In the hand it fights like bare hands. It can be traded.
+- **Winterfast Crackers:** one in every daily sack. Choose "Pull a cracker" on a player near you, or "Pull with..." on the cracker itself; they accept and you pull it together. Each of you gets a small gift (gingerbread, a few coins, an ore, a log, or just the joke) and one rare roll: a Paper Crown 1 in 50, otherwise a Santa Hat 1 in 100, otherwise a Candy Cane 1 in 100. No quest is needed for the roll. You can take part in 3 pulls a day. Crackers can be traded, and they keep working after the festival ends.
+- **Paper Crowns** in six colours: headgear with no stats, only from crackers. They can be traded.
+- Like other tradeable items, the Santa Hat, Candy Cane, crackers and Paper Crowns can be lost when you die.
+- **Winterfast Gingerbread:** Cooking 1, on a range or a campfire, from Gingerbread Dough, which Frost Imp Hoarders drop (6 kills in 10). It never burns, and it heals as much as Shrimp.
 - **Falling snow** in the festival towns, with a "Falling snow" switch in Settings.
 
 ## Improvements
@@ -58,6 +60,7 @@ Found something odd? Use Menu > Report a bug or tell us on the Discord. Availabl
 - The Undermarket's Rag Wraps follow Tailoring up: Rough 28 XP (was 22), Plain 62 (was 55), Sound 70 (was 62), Sturdy 105 (was 93).
 
 ## Fixes
+- Frost Imp Hoarders now give their Stolen Sacks (on the first day they gave none, so The Empty Sleigh couldn't be finished).
 - The Quietfin and Mistcarp spots at Quietside's jetty are there from the moment the server starts (some were missing until they moved).
 - Raw Quietfin's item card says it is a raw fish to cook first (Cooking 16), and how much less it heals eaten raw, instead of the cooked fish's "Eat to heal".
 `
