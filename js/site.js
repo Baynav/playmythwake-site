@@ -21,6 +21,16 @@
   var winterfast = now >= Date.UTC(2026, 11, 5) && now < Date.UTC(2027, 0, 4, 5);
   document.documentElement.classList.toggle("winterfast-season", winterfast);
   each("[data-winterfast-feature]", function (feature) { feature.hidden = !winterfast; });
+  if (winterfast) {
+    var sides = document.createDocumentFragment();
+    ["left", "right"].forEach(function (side) {
+      var strand = el("div", "winterfast-side winterfast-side--" + side);
+      strand.setAttribute("aria-hidden", "true");
+      for (var i = 0; i < 18; i++) strand.appendChild(el("i", "winterfast-bulb"));
+      sides.appendChild(strand);
+    });
+    document.body.appendChild(sides);
+  }
 
   /* ---- Players online, under the logo (every page) ----
      The game server writes data/hiscores.js every few minutes with "online: N", and it is published here about every

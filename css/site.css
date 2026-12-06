@@ -433,14 +433,83 @@ input:focus-visible, button:focus-visible, a:focus-visible { outline: 3px solid 
     radial-gradient(ellipse at 50% 0, #345947, transparent 65%);
   background-size: 79px 87px, 117px 131px, 100% 100%;
 }
-.winterfast-season .banner::before {
+/* Keep the seasonal trim in the gutters beside the 1000px page frame. */
+.winterfast-season body { padding-inline: 16px; }
+.winterfast-side {
+  position: fixed;
+  inset-block: 0;
+  left: max(0px, calc(50% - 800px));
+  width: clamp(16px, calc(50% - 500px), 300px);
+  display: grid;
+  grid-template-rows: repeat(18, minmax(52px, 1fr));
+  justify-items: center;
+  align-items: start;
+  overflow: hidden;
+  pointer-events: none;
+}
+.winterfast-side--right {
+  left: auto;
+  right: max(0px, calc(50% - 800px));
+}
+.winterfast-side::before {
   content: "";
   position: absolute;
-  z-index: 1;
-  inset: 0;
-  pointer-events: none;
-  background: url("../img/updates/winterfast/wreath.webp") left 3% center / auto min(65%, 106px) no-repeat,
-              url("../img/updates/winterfast/wreath.webp") right 3% center / auto min(65%, 106px) no-repeat;
+  inset-block: 0;
+  left: calc(50% - 2px);
+  width: 4px;
+  background: linear-gradient(90deg, #0c1c17, #4f6b48 49%, #1e3e2e 75%);
+  box-shadow: 1px 0 2px #050d0a83;
+}
+.winterfast-side::after {
+  content: "";
+  position: absolute;
+  top: clamp(32px, 8vh, 86px);
+  left: 50%;
+  transform: translateX(-50%);
+  width: min(81%, 150px);
+  aspect-ratio: 1;
+  background: url("../img/updates/winterfast/wreath.webp") center / contain no-repeat;
+  filter: drop-shadow(0 4px 3px #07130cb3);
+}
+.winterfast-bulb {
+  --bulb-color: #ef6252;
+  --bloom: #e94124;
+  --tilt: -23deg;
+  position: relative;
+  width: 12px;
+  height: 19px;
+  margin-top: 10px;
+  transform-origin: center -5px;
+  transform: rotate(var(--tilt));
+  border: 1px solid #241d16;
+  border-radius: 40% 40% 62% 62% / 25% 25% 85% 85%;
+  background:
+    radial-gradient(ellipse at 32% 29%, #fff9d9 0 9%, transparent 18%),
+    linear-gradient(110deg, #ffefa277, transparent 60%, #30211c50),
+    var(--bulb-color);
+  box-shadow: 0 0 5px color-mix(in srgb, var(--bloom) 85%, transparent),
+              0 0 13px color-mix(in srgb, var(--bloom) 38%, transparent);
+}
+.winterfast-bulb::before {
+  content: "";
+  position: absolute;
+  bottom: 95%;
+  left: 12%;
+  width: 76%;
+  height: 5px;
+  border-radius: 2px 2px 1px 1px;
+  background: linear-gradient(90deg, #1c3427, #948960 48%, #264036 79%);
+  box-shadow: 0 -1px #17291d;
+}
+.winterfast-bulb:nth-child(even) { --tilt: 26deg; }
+.winterfast-bulb:nth-child(4n + 2) { --bulb-color: #ffcf64; --bloom: #efab45; }
+.winterfast-bulb:nth-child(4n + 3) { --bulb-color: #71c99d; --bloom: #4cbd81; }
+.winterfast-bulb:nth-child(4n) { --bulb-color: #8dc6e8; --bloom: #539ac8; }
+@media (max-width: 1071px) {
+  .winterfast-side::after { display: none; }
+  .winterfast-side::before { width: 2px; left: calc(50% - 1px); }
+  .winterfast-bulb { width: 7px; height: 11px; }
+  .winterfast-bulb::before { height: 3px; }
 }
 .winterfast-season .banner::after {
   background-image:
@@ -504,10 +573,6 @@ input:focus-visible, button:focus-visible, a:focus-visible { outline: 3px solid 
   object-fit: contain;
   object-position: bottom;
   filter: drop-shadow(0 3px 2px #102c2480);
-}
-@media (max-width: 640px) {
-  .winterfast-season .banner::before { background-size: clamp(26px, 9vw, 48px) auto; }
-  .winterfast-season .banner .logo { max-width: 71%; }
 }
 @media (max-width: 480px) {
   .winterfast-feature { grid-template-columns: 1fr; }
