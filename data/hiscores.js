@@ -1,6 +1,6 @@
 /* Mythwake hiscores - written by the game server (Server/src/Hiscores.cs). Do not edit by hand. */
 window.MYTHWAKE_HISCORES = {
-  updated: "2026-12-06 04:38 UTC",
+  updated: "2026-12-06 04:47 UTC",
   online: 2,
   players: [
     { name: "Vedder96", skills: [[20, 52625], [20, 55810], [28, 194832], [20, 50450], [24, 117975], [19, 44697], [20, 50448], [24, 117636], [16, 23742], [16, 23853], [18, 33994], [19, 39893], [17, 29281], [17, 30749]] },
@@ -57,7 +57,7 @@ window.MYTHWAKE_HISCORES = {
     duel_wins: [],
     rush_best_streak: [{ name: "Bay", score: 12 }],
     rush_orders: [{ name: "Bay", score: 12 }],
-    fogwrack_returns: [{ name: "Vedder96", score: 1069 }, { name: "Bay", score: 571 }, { name: "JaiDGreat", score: 9 }, { name: "MKTAY", score: 4 }],
+    fogwrack_returns: [{ name: "Vedder96", score: 1069 }, { name: "Bay", score: 578 }, { name: "JaiDGreat", score: 9 }, { name: "MKTAY", score: 4 }],
     fogborn_defeated: [{ name: "Bay", score: 10 }],
     lanterns_lit: [{ name: "Vedder96", score: 3 }, { name: "Bay", score: 3 }, { name: "Erc", score: 3 }, { name: "JaiDGreat", score: 2 }],
     wreck_searches: [{ name: "Erc", score: 17 }, { name: "Bay", score: 13 }],
