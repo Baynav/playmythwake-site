@@ -1,10 +1,10 @@
 /* Mythwake hiscores - written by the game server (Server/src/Hiscores.cs). Do not edit by hand. */
 window.MYTHWAKE_HISCORES = {
-  updated: "2026-12-06 05:19 UTC",
+  updated: "2026-12-06 05:28 UTC",
   online: 2,
   players: [
-    { name: "Vedder96", skills: [[20, 52625], [20, 55810], [28, 194832], [20, 50450], [24, 117975], [19, 44697], [20, 50448], [24, 120201], [16, 23742], [16, 23853], [18, 33994], [19, 39893], [17, 30331], [17, 30749]] },
-    { name: "Bay", skills: [[13, 11036], [25, 124753], [22, 77900], [17, 27712], [22, 83589], [22, 77456], [17, 26140], [21, 65568], [25, 120872], [19, 47761], [11, 6666], [19, 39878], [23, 87077], [17, 26048]] },
+    { name: "Vedder96", skills: [[20, 52625], [20, 55810], [28, 194832], [20, 50450], [24, 117975], [19, 44697], [20, 50448], [25, 120942], [16, 23742], [16, 23853], [18, 33994], [19, 39893], [17, 30640], [17, 30749]] },
+    { name: "Bay", skills: [[13, 11036], [25, 124753], [22, 77900], [17, 27712], [22, 83589], [22, 77456], [17, 26140], [21, 65744], [25, 120872], [19, 47761], [11, 6666], [19, 39878], [23, 87077], [17, 26048]] },
     { name: "Erc", skills: [[11, 5647], [23, 97187], [9, 2657], [14, 14158], [19, 41831], [20, 51455], [16, 21641], [13, 12117], [18, 36676], [17, 29044], [16, 21797], [15, 17895], [5, 636], [12, 7032]] },
     { name: "Mckdank", skills: [[23, 94556], [10, 4022], [20, 49848], [22, 74509], [22, 77622], [15, 15751], [8, 1642], [16, 22842], [12, 7487], [13, 12046], [5, 658], [6, 837], [9, 2821], [14, 13829]] },
     { name: "JaiDGreat", skills: [[5, 534], [1, 0], [17, 26438], [12, 7474], [14, 14483], [7, 1140], [7, 1127], [11, 6846], [8, 1652], [6, 786], [9, 2483], [9, 2591], [5, 640], [6, 1002]] },
@@ -50,14 +50,14 @@ window.MYTHWAKE_HISCORES = {
     { name: "SirKenneth", skills: [[1, 0], [1, 0], [1, 0], [1, 0], [10, 3525], [1, 0], [1, 0], [1, 0], [1, 0], [1, 0], [1, 0], [1, 0], [1, 0], [1, 0]] }
   ],
   guilds: [
-    { name: "Periphery", emblem: [4, 0, 24, 3], members: 2, total: 551 }
+    { name: "Periphery", emblem: [4, 0, 24, 3], members: 2, total: 552 }
   ],
   minigames: {
     duel_best_rung: [],
     duel_wins: [],
     rush_best_streak: [{ name: "Bay", score: 12 }],
     rush_orders: [{ name: "Bay", score: 12 }],
-    fogwrack_returns: [{ name: "Vedder96", score: 1106 }, { name: "Bay", score: 579 }, { name: "JaiDGreat", score: 9 }, { name: "MKTAY", score: 4 }],
+    fogwrack_returns: [{ name: "Vedder96", score: 1122 }, { name: "Bay", score: 579 }, { name: "JaiDGreat", score: 9 }, { name: "MKTAY", score: 4 }],
     fogborn_defeated: [{ name: "Bay", score: 10 }],
     lanterns_lit: [{ name: "Vedder96", score: 3 }, { name: "Bay", score: 3 }, { name: "Erc", score: 3 }, { name: "JaiDGreat", score: 2 }],
     wreck_searches: [{ name: "Erc", score: 17 }, { name: "Bay", score: 13 }],
