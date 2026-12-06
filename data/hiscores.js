@@ -1,6 +1,6 @@
 /* Mythwake hiscores - written by the game server (Server/src/Hiscores.cs). Do not edit by hand. */
 window.MYTHWAKE_HISCORES = {
-  updated: "2026-12-06 02:58 UTC",
+  updated: "2026-12-06 03:08 UTC",
   online: 1,
   players: [
     { name: "Vedder96", skills: [[20, 52625], [20, 55810], [28, 194832], [20, 50450], [24, 117975], [19, 44697], [20, 50448], [24, 112905], [16, 23742], [16, 23853], [18, 33994], [19, 39893], [17, 27313], [17, 30749]] },
