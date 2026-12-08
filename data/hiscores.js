@@ -1,9 +1,9 @@
 /* Mythwake hiscores - written by the game server (Server/src/Hiscores.cs). Do not edit by hand. */
 window.MYTHWAKE_HISCORES = {
-  updated: "2026-12-08 00:19 UTC",
+  updated: "2026-12-08 00:29 UTC",
   online: 1,
   players: [
-    { name: "Vedder96", skills: [[20, 52625], [20, 55959], [28, 194832], [20, 50595], [24, 118061], [19, 44697], [20, 50448], [25, 124932], [16, 23742], [16, 23853], [18, 33994], [19, 39893], [18, 32416], [17, 30749]] },
+    { name: "Vedder96", skills: [[20, 52625], [20, 56519], [28, 194832], [20, 51146], [24, 118418], [19, 44697], [20, 50448], [25, 125796], [16, 23742], [16, 23853], [18, 33994], [19, 39997], [18, 32443], [17, 30749]] },
     { name: "Bay", skills: [[13, 11036], [25, 124753], [22, 77900], [17, 27750], [22, 83600], [22, 77456], [17, 26140], [21, 66140], [25, 120872], [19, 47761], [11, 6666], [19, 39878], [23, 87656], [17, 26048]] },
     { name: "Erc", skills: [[11, 5647], [23, 97187], [9, 2657], [14, 14158], [19, 41831], [20, 51455], [16, 21641], [13, 12117], [18, 36676], [17, 29044], [16, 21797], [15, 17895], [5, 636], [12, 7032]] },
     { name: "Mckdank", skills: [[23, 94556], [10, 4022], [20, 49848], [22, 74509], [22, 77622], [15, 15751], [8, 1642], [16, 22842], [12, 7487], [13, 12046], [5, 658], [6, 837], [9, 2821], [14, 13829]] },
@@ -58,7 +58,7 @@ window.MYTHWAKE_HISCORES = {
     duel_wins: [],
     rush_best_streak: [{ name: "Bay", score: 12 }],
     rush_orders: [{ name: "Bay", score: 12 }],
-    fogwrack_returns: [{ name: "Vedder96", score: 1192 }, { name: "Bay", score: 585 }, { name: "JaiDGreat", score: 9 }, { name: "MKTAY", score: 4 }],
+    fogwrack_returns: [{ name: "Vedder96", score: 1193 }, { name: "Bay", score: 585 }, { name: "JaiDGreat", score: 9 }, { name: "MKTAY", score: 4 }],
     fogborn_defeated: [{ name: "Bay", score: 10 }],
     lanterns_lit: [{ name: "Vedder96", score: 3 }, { name: "Bay", score: 3 }, { name: "Erc", score: 3 }, { name: "JaiDGreat", score: 2 }],
     wreck_searches: [{ name: "Erc", score: 17 }, { name: "Bay", score: 13 }],
