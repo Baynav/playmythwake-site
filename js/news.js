@@ -13,6 +13,34 @@
 
 window.MYTHWAKE_NEWS = [
   {
+    date: "2026-12-13",
+    category: "Patch notes",
+    title: "Winterfast Gift Rounds in Your Journal, and Fixes",
+    published: "2026-12-13T16:22:29Z",
+    body: `
+A new version of the game is out on the Microsoft Store and Google Play. Update to get it: it puts your Gift Round in the quest journal and fixes a few things from Winterfast's first days.
+
+Found something odd? Use Menu > Report a bug or tell us on the Discord. Available on Windows (Microsoft Store) and Android (Google Play).
+
+## Highlights
+- **Your Gift Round in the journal.** Every gift you owe is listed by name and town, ticked off as you deliver it and marked in the world.
+- **All the Frost Imps on the map.** The Empty Sleigh now marks the imps in every town it sends you to.
+
+## New
+- **Gift Round in the quest journal:** taking the Giftwright's sack adds "Gift Round" with the day's five people by name and town. Each delivery is ticked off, everyone still owed has a "?" over them and a mark on the world map, and once all five are done it reads "Return to the Giftwright" until you hand the sack in.
+
+## Improvements
+- A Gift Sack you've finished can still be handed in for a day after Gift Rounds end: until Tue Jan 5, 05:00 UTC (was Mon Jan 4, 05:00 UTC).
+- The "[Z] Pick up" prompt now sits under your name instead of across your face.
+- Long lines in the quest tracker end in "..." instead of running past it; hover over one to read it in full.
+
+## Fixes
+- Fixed The Empty Sleigh marking only Lanvean's Frost Imps on the world map: the imps in Pellow and Tolvadden are marked too.
+- Fixed the Candy Cane leaving a blade's slash when swung.
+- Fixed wreaths and other decorations on a building's front staying solid in front of you when you walk in: they now fade with the wall.
+`
+  },
+  {
     date: "2026-12-05",
     category: "Event",
     title: "Winterfast - the Giftwright, the Santa Hat and Crackers to Pull",
